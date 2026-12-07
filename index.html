@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitytech | Engenharia de Software & Soluções Corporativas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f4ff',
+                            100: '#e0e9fe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            900: '#0f172a',
+                            navy: '#0b1329',
+                            gold: '#f59e0b',
+                            emerald: '#10b981'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-card {
+            background: rgba(15, 23, 42, 0.75);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, rgba(37, 99, 235, 0.15), transparent 50%),
+                        radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.08), transparent 50%),
+                        #0b1329;
+        }
+    </style>
+</head>
+<body class="bg-brand-navy text-slate-200 font-sans antialiased selection:bg-brand-600 selection:text-white">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-card border-b border-slate-800/60 bg-brand-navy/90 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="#" class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-600 to-cyan-400 flex items-center justify-center shadow-lg shadow-brand-600/30 font-extrabold text-white text-xl">V</div>
+                    <span class="text-2xl font-extrabold tracking-tight text-white">Vity<span class="text-brand-500">tech</span></span>
+                </a>
+                
+                <nav class="hidden md:flex items-center gap-8 text-sm font-semibold">
+                    <a href="#home" class="text-slate-300 hover:text-brand-500 transition-colors">Início</a>
+                    <a href="#servicos" class="text-slate-300 hover:text-brand-500 transition-colors">Desenvolvimento</a>
+                    <a href="#produtos" class="text-slate-300 hover:text-brand-500 transition-colors">Nossos Softwares</a>
+                    <a href="#orcamento" class="text-slate-300 hover:text-brand-500 transition-colors">Simulador</a>
+                    <a href="#contato" class="text-slate-300 hover:text-brand-500 transition-colors">Contato</a>
+                </nav>
+
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="https://wa.me/5521982628899?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Vitytech%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-5 py-2.5 rounded-xl shadow-lg shadow-emerald-900/30 transition-all flex items-center gap-2">
+                        <i class="fab fa-whatsapp text-lg"></i> Falar com Consultor
+                    </a>
+                </div>
+
+                <button id="mobile-menu-btn" class="md:hidden text-slate-300 hover:text-white p-2 text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-800 bg-slate-900/95 px-4 pt-4 pb-6 space-y-3">
+            <a href="#home" class="block text-slate-300 hover:text-white font-medium">Início</a>
+            <a href="#servicos" class="block text-slate-300 hover:text-white font-medium">Desenvolvimento</a>
+            <a href="#produtos" class="block text-slate-300 hover:text-white font-medium">Nossos Softwares</a>
+            <a href="#orcamento" class="block text-slate-300 hover:text-white font-medium">Simulador</a>
+            <a href="#contato" class="block text-slate-300 hover:text-white font-medium">Contato</a>
+            <a href="https://wa.me/5521982628899?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Vitytech." target="_blank" class="block w-full text-center bg-emerald-600 text-white font-bold py-3 rounded-xl">
+                <i class="fab fa-whatsapp mr-2"></i> WhatsApp: (21) 98262-8899
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 md:pt-40 md:pb-28 hero-gradient relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-500/10 border border-brand-500/20 text-brand-500 text-xs font-bold uppercase tracking-wider">
+                        <i class="fas fa-rocket text-sm"></i> Software House & Enterprise SaaS
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight">
+                        Transformamos processos em <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-500 via-cyan-400 to-emerald-400">Softwares de Alta Performance</span>
+                    </h1>
+                    <p class="text-slate-400 text-lg sm:text-xl max-w-2xl font-normal leading-relaxed">
+                        Desenvolvimento de sistemas sob medida e plataformas SaaS completas para escritórios de advocacia, clínicas de saúde e empresas em crescimento.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="#produtos" class="w-full sm:w-auto px-8 py-4 bg-brand-600 hover:bg-brand-500 text-white font-bold rounded-xl shadow-xl shadow-brand-600/30 transition-all flex items-center justify-center gap-3">
+                            Ver Nossos Softwares <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#servicos" class="w-full sm:w-auto px-8 py-4 border border-slate-700 hover:border-slate-500 text-slate-300 hover:text-white font-bold rounded-xl transition-all flex items-center justify-center gap-2">
+                            <i class="fas fa-code"></i> Projeto Sob Medida
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 relative">
+                    <div class="p-6 rounded-2xl glass-card shadow-2xl relative z-10 border border-slate-700/50">
+                        <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+                            <div class="flex gap-2">
+                                <span class="w-3 h-3 rounded-full bg-red-500"></span>
+                                <span class="w-3 h-3 rounded-full bg-yellow-500"></span>
+                                <span class="w-3 h-3 rounded-full bg-green-500"></span>
+                            </div>
+                            <span class="text-xs text-slate-400 font-mono">vitytech.com.br</span>
+                        </div>
+                        <div class="py-6 space-y-4">
+                            <div class="flex items-center gap-4 p-3 rounded-lg bg-slate-900/60 border border-slate-800">
+                                <div class="w-10 h-10 rounded-lg bg-brand-600/20 text-brand-500 flex items-center justify-center">
+                                    <i class="fas fa-gavel text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-white text-sm">ERP Vity ADV</h4>
+                                    <p class="text-xs text-slate-400">Gestão Jurídica & Processos</p>
+                                </div>
+                                <span class="ml-auto text-xs font-bold text-emerald-400 bg-emerald-950/60 border border-emerald-800/50 px-2 py-1 rounded">Ativo</span>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-lg bg-slate-900/60 border border-slate-800">
+                                <div class="w-10 h-10 rounded-lg bg-emerald-600/20 text-emerald-400 flex items-center justify-center">
+                                    <i class="fas fa-user-md text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-white text-sm">Vity Med / PuraPelle</h4>
+                                    <p class="text-xs text-slate-400">Prontuário & Atendimento Médico</p>
+                                </div>
+                                <span class="ml-auto text-xs font-bold text-emerald-400 bg-emerald-950/60 border border-emerald-800/50 px-2 py-1 rounded">Ativo</span>
+                            </div>
+                            <div class="flex items-center gap-4 p-3 rounded-lg bg-slate-900/60 border border-slate-800">
+                                <div class="w-10 h-10 rounded-lg bg-purple-600/20 text-purple-400 flex items-center justify-center">
+                                    <i class="fas fa-cogs text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-white text-sm">Sistemas Customizados</h4>
+                                    <p class="text-xs text-slate-400">APIs, Automações & Web Apps</p>
+                                </div>
+                                <span class="ml-auto text-xs font-bold text-brand-400 bg-brand-950/60 border border-brand-800/50 px-2 py-1 rounded">Sob Consulta</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Desenvolvimento Sob Medida -->
+    <section id="servicos" class="py-20 bg-slate-900/60 border-t border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-bold text-brand-500 uppercase tracking-widest mb-3">Desenvolvimento Sob Medida</h2>
+                <h3 class="text-3xl sm:text-4xl font-extrabold text-white">Criamos o sistema ideal para o seu modelo de negócio</h3>
+                <p class="text-slate-400 mt-4 text-base">Se a sua operação precisa de automação exclusiva, integração de dados ou sistemas web robustos, a Vitytech constrói do zero.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl glass-card hover:border-brand-500/50 transition-all group">
+                    <div class="w-14 h-14 rounded-xl bg-brand-600/20 text-brand-500 flex items-center justify-center text-2xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition-all">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Sistemas Web & ERPs</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Plataformas completas de gestão financeira, estoque, clientes e workflows com telas modernas e relatórios em tempo real.</p>
+                </div>
+                <div class="p-8 rounded-2xl glass-card hover:border-brand-500/50 transition-all group">
+                    <div class="w-14 h-14 rounded-xl bg-emerald-600/20 text-emerald-400 flex items-center justify-center text-2xl mb-6 group-hover:bg-emerald-600 group-hover:text-white transition-all">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Integrações & APIs</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Conexão segura entre bancos de dados, gateways de pagamento, emissão de notas fiscais e sistemas externos.</p>
+                </div>
+                <div class="p-8 rounded-2xl glass-card hover:border-brand-500/50 transition-all group">
+                    <div class="w-14 h-14 rounded-xl bg-purple-600/20 text-purple-400 flex items-center justify-center text-2xl mb-6 group-hover:bg-purple-600 group-hover:text-white transition-all">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Automação de Processos</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Scripts, alertas via WhatsApp/E-mail e rotinas automatizadas para otimizar o tempo e eliminar erros manuais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nossos Produtos SaaS -->
+    <section id="produtos" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-bold text-brand-500 uppercase tracking-widest mb-3">Softwares da Vitytech</h2>
+                <h3 class="text-3xl sm:text-4xl font-extrabold text-white">Soluções prontas e especializadas por segmento</h3>
+                <p class="text-slate-400 mt-4 text-base">Conheça nossos softwares prontos para uso com alta segurança e suporte técnico dedicado.</p>
+            </div>
+
+            <!-- Produto 1: ERP Vity ADV -->
+            <div class="mb-16 p-8 md:p-12 rounded-3xl glass-card border border-brand-500/30 relative overflow-hidden">
+                <div class="grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-brand-500/20 text-brand-400 font-semibold text-xs">
+                            <i class="fas fa-gavel"></i> Módulo Jurídico
+                        </div>
+                        <h4 class="text-3xl font-extrabold text-white">ERP Vity ADV</h4>
+                        <p class="text-slate-300 leading-relaxed">
+                            Sistema completo para escritórios de advocacia e advogados autônomos. Controle de processos judiciais, agenda de prazos, financeiro com honorários recorrentes, banco de documentos e CRM de atendimento.
+                        </p>
+                        <div class="grid sm:grid-cols-2 gap-3 text-sm text-slate-300 pt-2">
+                            <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-400"></i> Gestão de Processos & Prazos</div>
+                            <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-400"></i> Financeiro & Honorários</div>
+                            <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-400"></i> Procurações & Modelos</div>
+                            <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-400"></i> CRM & Triage de Clientes</div>
+                        </div>
+                        <div class="pt-4 flex flex-wrap gap-4">
+                            <a href="https://wa.me/5521982628899?text=Quero%20uma%20demonstra%C3%A7%C3%A3o%20do%20ERP%20Vity%20ADV" target="_blank" class="px-6 py-3 bg-brand-600 hover:bg-brand-500 text-white font-bold rounded-xl shadow-lg transition-all flex items-center gap-2">
+                                Solicitar Demonstração <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-slate-900/80 p-6 rounded-2xl border border-slate-800">
+                        <div class="flex items-center justify-between pb-3 border-b border-slate-800 mb-4">
+                            <span class="text-xs font-bold text-slate-300">Dashboard Jurídico</span>
+                            <span class="text-xs text-brand-400 font-mono">vityadv.com.br</span>
+                        </div>
+                        <div class="space-y-3 text-xs">
+                            <div class="p-3 bg-slate-950 rounded border border-slate-800 flex justify-between">
+                                <span class="text-slate-400">Processos Ativos:</span>
+                                <span class="font-bold text-white">142</span>
+                            </div>
+                            <div class="p-3 bg-slate-950 rounded border border-slate-800 flex justify-between">
+                                <span class="text-slate-400">Honorários a Receber:</span>
+                                <span class="font-bold text-emerald-400">R$ 48.500,00</span>
+                            </div>
+                            <div class="p-3 bg-slate-950 rounded border border-slate-800 flex justify-between">
+                                <span class="text-slate-400">Próxima Audiência:</span>
+                                <span class="font-bold text-amber-400">Amanhã - 14:30h</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produto 2: Vity Med / PuraPelle -->
+            <div class="p-8 md:p-12 rounded-3xl glass-card border border-emerald-500/30 relative overflow-hidden">
+                <div class="grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-emerald-500/20 text-emerald-400 font-semibold text-xs">
+                            <i class="fas fa-user-md"></i> Módulo Saúde & Estética
+                        </div>
+                        <h4 class="text-3xl font-extrabold text-white">Vity Med / PuraPelle System</h4>
+                        <p class="text-slate-300 leading-relaxed">
+                            Plataforma especializada em gestão de consultórios médicos, clínicas de estética e biomédicas. Inclui prontuário eletrônico completo, anamnese personalizável, histórico de tratamentos e controle de sessões.
+                        </p>
+                        <div class="grid sm:grid-cols-2 gap-3 text-sm text-slate-300 pt-2">
+                            <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-400"></i> Prontuário Eletrônico</div>
+                            <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-400"></i> Histórico de Procedimentos</div>
+                            <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-400"></i> Anamnese & Canvas Facial</div>
+                            <div class="flex items-center gap-2"><i class="fas fa-check text-emerald-400"></i> Agenda & Retornos</div>
+                        </div>
+                        <div class="pt-4 flex flex-wrap gap-4">
+                            <a href="https://wa.me/5521982628899?text=Quero%20saber%20mais%20sobre%20o%20Vity%20Med%20/%20PuraPelle" target="_blank" class="px-6 py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl shadow-lg transition-all flex items-center gap-2">
+                                Conhecer Plataforma Médica <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-slate-900/80 p-6 rounded-2xl border border-slate-800">
+                        <div class="flex items-center justify-between pb-3 border-b border-slate-800 mb-4">
+                            <span class="text-xs font-bold text-slate-300">Prontuário de Atendimento</span>
+                            <span class="text-xs text-emerald-400 font-mono">vitytech.com.br</span>
+                        </div>
+                        <div class="space-y-3 text-xs">
+                            <div class="p-3 bg-slate-950 rounded border border-slate-800 flex justify-between">
+                                <span class="text-slate-400">Pacientes Cadastrados:</span>
+                                <span class="font-bold text-white">328</span>
+                            </div>
+                            <div class="p-3 bg-slate-950 rounded border border-slate-800 flex justify-between">
+                                <span class="text-slate-400">Sessões Realizadas:</span>
+                                <span class="font-bold text-emerald-400">1.140</span>
+                            </div>
+                            <div class="p-3 bg-slate-950 rounded border border-slate-800 flex justify-between">
+                                <span class="text-slate-400">Ficha Técnica:</span>
+                                <span class="font-bold text-cyan-400">Anamnese Concluída</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Simulador de Orçamento -->
+    <section id="orcamento" class="py-20 bg-slate-900/80 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-xs font-bold text-brand-500 uppercase tracking-widest mb-2">Simulador Interativo</h2>
+                <h3 class="text-3xl font-extrabold text-white">Estime seu Projeto com a Vitytech</h3>
+                <p class="text-slate-400 text-sm mt-2">Selecione o tipo de solução para gerar uma estimativa inicial e iniciar o atendimento.</p>
+            </div>
+
+            <div class="glass-card p-8 rounded-3xl border border-slate-700/60 shadow-2xl">
+                <div class="space-y-6">
+                    <div>
+                        <label class="block text-sm font-bold text-slate-300 mb-2">Qual tipo de sistema você precisa?</label>
+                        <select id="sim-tipo" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-white focus:outline-none focus:border-brand-500">
+                            <option value="adv">ERP Vity ADV (Assinatura Jurídica)</option>
+                            <option value="med">Vity Med / PuraPelle (Assinatura Consultório)</option>
+                            <option value="custom">Desenvolvimento Sob Medida (Web App / API)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-bold text-slate-300 mb-2">Número de Usuários / Operadores:</label>
+                        <select id="sim-users" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-white focus:outline-none focus:border-brand-500">
+                            <option value="1">1 Usuário / Autônomo</option>
+                            <option value="5">Até 5 Usuários</option>
+                            <option value="15">Até 15 Usuários</option>
+                            <option value="50">Equipe Grande (+15 Usuários)</option>
+                        </select>
+                    </div>
+
+                    <div class="p-4 bg-slate-950 rounded-xl border border-slate-800 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-slate-400 block">Estimativa Preliminar:</span>
+                            <span id="sim-resultado" class="text-2xl font-black text-emerald-400">Plano Sob Consulta</span>
+                        </div>
+                        <button id="btn-whatsapp-sim" class="px-6 py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl transition-all flex items-center gap-2 text-sm">
+                            <i class="fab fa-whatsapp"></i> Enviar Orçamento
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12">
+                <div class="lg:col-span-5 space-y-6">
+                    <h2 class="text-xs font-bold text-brand-500 uppercase tracking-widest">Fale Conosco</h2>
+                    <h3 class="text-3xl font-extrabold text-white">Pronto para transformar a tecnologia da sua empresa?</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Entre em contato diretamente pelo WhatsApp da Vitytech ou envie sua solicitação. Respondemos rapidamente.
+                    </p>
+
+                    <div class="space-y-4 pt-4">
+                        <div class="flex items-center gap-4 p-4 rounded-xl glass-card">
+                            <div class="w-12 h-12 rounded-lg bg-emerald-600/20 text-emerald-400 flex items-center justify-center text-xl">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs text-slate-400 block">WhatsApp / Comercial</span>
+                                <a href="https://wa.me/5521982628899" target="_blank" class="font-bold text-white hover:text-emerald-400 transition-colors">+55 (21) 98262-8899</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4 p-4 rounded-xl glass-card">
+                            <div class="w-12 h-12 rounded-lg bg-brand-600/20 text-brand-500 flex items-center justify-center text-xl">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs text-slate-400 block">Domínio Oficial</span>
+                                <span class="font-bold text-white">vitytech.com.br</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7">
+                    <form id="form-contato" class="glass-card p-8 rounded-3xl border border-slate-700/60 space-y-4">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-300 mb-1">Nome Completo</label>
+                                <input type="text" id="c-nome" required class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-white focus:outline-none focus:border-brand-500 text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-300 mb-1">Telefone / WhatsApp</label>
+                                <input type="text" id="c-phone" required placeholder="(21) 98262-8899" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-white focus:outline-none focus:border-brand-500 text-sm">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-300 mb-1">E-mail Profissional</label>
+                            <input type="email" id="c-email" required class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-white focus:outline-none focus:border-brand-500 text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-300 mb-1">Mensagem / Projeto</label>
+                            <textarea id="c-msg" rows="4" required placeholder="Descreva brevemente sua necessidade..." class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-white focus:outline-none focus:border-brand-500 text-sm"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-4 bg-brand-600 hover:bg-brand-500 text-white font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2">
+                            <i class="fas fa-paper-plane"></i> Enviar para WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-slate-950 border-t border-slate-900 text-sm text-slate-400">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-brand-600 text-white font-bold flex items-center justify-center">V</div>
+                <span class="font-extrabold text-white text-lg">Vitytech</span>
+            </div>
+            <div class="text-center md:text-left text-xs text-slate-500">
+                © 2026 Vitytech Soluções em Tecnologia. Todos os direitos reservados.<br>
+                Desenvolvimento de Software, ERP Vity ADV & Vity Med.
+            </div>
+            <div class="flex gap-4">
+                <a href="https://wa.me/5521982628899" target="_blank" class="w-10 h-10 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-emerald-400 hover:bg-emerald-600 hover:text-white transition-all">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Interactive Simulator Calculation
+        const simTipo = document.getElementById('sim-tipo');
+        const simUsers = document.getElementById('sim-users');
+        const simResultado = document.getElementById('sim-resultado');
+        const btnSim = document.getElementById('btn-whatsapp-sim');
+
+        function calcularSimulacao() {
+            const tipo = simTipo.value;
+            const users = simUsers.value;
+            let texto = '';
+
+            if (tipo === 'adv') {
+                if (users === '1') texto = 'R$ 99,00 / mês';
+                else if (users === '5') texto = 'R$ 199,00 / mês';
+                else if (users === '15') texto = 'R$ 349,00 / mês';
+                else texto = 'Sob Consulta (Personalizado)';
+            } else if (tipo === 'med') {
+                if (users === '1') texto = 'R$ 119,00 / mês';
+                else if (users === '5') texto = 'R$ 229,00 / mês';
+                else texto = 'Sob Consulta (Personalizado)';
+            } else {
+                texto = 'Projeto Sob Medida (Sob Consulta)';
+            }
+
+            simResultado.textContent = texto;
+        }
+
+        simTipo.addEventListener('change', calcularSimulacao);
+        simUsers.addEventListener('change', calcularSimulacao);
+        calcularSimulacao();
+
+        btnSim.addEventListener('click', () => {
+            const tipoTexto = simTipo.options[simTipo.selectedIndex].text;
+            const userTexto = simUsers.options[simUsers.selectedIndex].text;
+            const msg = `Ol%C3%A1!%20Fiz%20uma%20simula%C3%A7%C3%A3o%20no%20site%20da%20Vitytech:%0A-%20Sistema:%20${encodeURIComponent(tipoTexto)}%0A-%20Porte:%20${encodeURIComponent(userTexto)}%0A-%20Estimativa:%20${encodeURIComponent(simResultado.textContent)}`;
+            window.open(`https://wa.me/5521982628899?text=${msg}`, '_blank');
+        });
+
+        // Form Submit Redirect to WhatsApp
+        document.getElementById('form-contato').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const nome = document.getElementById('c-nome').value;
+            const phone = document.getElementById('c-phone').value;
+            const email = document.getElementById('c-email').value;
+            const msg = document.getElementById('c-msg').value;
+
+            const text = `Ol%C3%A1%20Vitytech!%0ANovo%20contato%20pelo%20site:%0A-Nome:%20${encodeURIComponent(nome)}%0A-Telefone:%20${encodeURIComponent(phone)}%0A-Email:%20${encodeURIComponent(email)}%0A-Mensagem:%20${encodeURIComponent(msg)}`;
+            window.open(`https://wa.me/5521982628899?text=${text}`, '_blank');
+        });
+    </script>
+</body>
+</html>
